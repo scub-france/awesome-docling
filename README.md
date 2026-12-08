@@ -57,6 +57,8 @@ Core repositories maintained by [docling-project](https://github.com/docling-pro
 | ![](https://img.shields.io/github/stars/docling-project/docling-ts?style=flat-square&label=%E2%AD%90) | [**docling-ts**](https://github.com/docling-project/docling-ts) | Official TypeScript/JS library and web components for Docling JSON output |
 | ![](https://img.shields.io/github/stars/docling-project/docling-metrics?style=flat-square&label=%E2%AD%90) | [**docling-metrics**](https://github.com/docling-project/docling-metrics) | Core package for type and interface definitions of docling metric implementations |
 | ![](https://img.shields.io/github/stars/docling-project/docling-cvat-tools?style=flat-square&label=%E2%AD%90) | [**docling-cvat-tools**](https://github.com/docling-project/docling-cvat-tools) | Collection of CVAT parsing and campaign utilities for Docling |
+| ![](https://img.shields.io/github/stars/docling-project/docling-context?style=flat-square&label=%E2%AD%90) | [**docling-context**](https://github.com/docling-project/docling-context) | None |
+| ![](https://img.shields.io/github/stars/docling-project/benchmark-feedback?style=flat-square&label=%E2%AD%90) | [**benchmark-feedback**](https://github.com/docling-project/benchmark-feedback) | Feedback issues submitted from the benchmark board of docling.ai |
 
 ## Models
 
@@ -114,6 +116,8 @@ Official RAG examples with **Milvus**, **Weaviate**, **Qdrant**, and **OpenSearc
 | ![](https://img.shields.io/github/stars/scub-france/SmolDocling-visualizer?style=flat-square&label=%E2%AD%90) | [**Docling Studio**](https://github.com/scub-france/SmolDocling-visualizer) | Visual inspection layer — side-by-side source vs. DoclingDocument comparison *(SCUB)* |
 | ![](https://img.shields.io/github/stars/hparreao/doclingconverter?style=flat-square&label=%E2%AD%90) | [**DoclingConverter**](https://github.com/hparreao/doclingconverter) | Streamlit UI for converting documents to Markdown, JSON, or YAML |
 | ![](https://img.shields.io/github/stars/captv89/OpenDA?style=flat-square&label=%E2%AD%90) | [**OpenDA**](https://github.com/captv89/OpenDA) | Open-source Human-in-the-Loop AI platform for maritime port agency cost validation. |
+| ![](https://img.shields.io/github/stars/saqrianoo/Pagelore?style=flat-square&label=%E2%AD%90) | [**Pagelore**](https://github.com/saqrianoo/Pagelore) | Open-source retrieval layer for any AI app. Turn files, web pages, S3 and text into cited passages. Hybrid search, reranking, graph RAG, query rewriting, contextual chunks, per-document permissions and built-in evaluation. 9 vector DBs, 18 embedding providers. FastAPI + Postgres. |
+| ![](https://img.shields.io/github/stars/Yonagi043/vestigium?style=flat-square&label=%E2%AD%90) | [**vestigium**](https://github.com/Yonagi043/vestigium) | Every answer leaves a trace back to its page. An MCP server that lets AI agents read long PDFs by address and cite the pages. |
 
 ### RAG Systems
 
@@ -125,6 +129,10 @@ Official RAG examples with **Milvus**, **Weaviate**, **Qdrant**, and **OpenSearc
 | ![](https://img.shields.io/github/stars/royjoydeep348/docling-rag-agent?style=flat-square&label=%E2%AD%90) | [**docling-rag-agent**](https://github.com/royjoydeep348/docling-rag-agent) | CLI RAG agent with PostgreSQL/pgvector, streaming responses, Docling tutorials included |
 | ![](https://img.shields.io/github/stars/LeDat98/NexusRAG?style=flat-square&label=%E2%AD%90) | [**NexusRAG**](https://github.com/LeDat98/NexusRAG) | Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models. |
 | ![](https://img.shields.io/github/stars/NameetP/pdfmux?style=flat-square&label=%E2%AD%90) | [**pdfmux**](https://github.com/NameetP/pdfmux) | PDF extraction that checks its own work. #2 reading order accuracy — zero AI, zero GPU, zero cost. |
+| ![](https://img.shields.io/github/stars/unitedrhino/docling?style=flat-square&label=%E2%AD%90) | [**docling**](https://github.com/unitedrhino/docling) | Get your documents ready for gen AI, in pure Go. A Go alternative to anydoc & Docling — 纯 Go 实现的文档解析库:PDF/Word/PPT/Excel/HTML/Markdown/EML/图片等 12 种格式统一解析为 Docling 协议(Markdown/JSON/content_list),表格还原·多栏阅读顺序·图表数据回填,OCR 收敛为一个大模型接口,单二进制零依赖,快 34~153 倍。联犀物联网平台知识库同款引擎。 |
+| ![](https://img.shields.io/github/stars/AbdoslamB/InkDoc?style=flat-square&label=%E2%AD%90) | [**InkDoc**](https://github.com/AbdoslamB/InkDoc) | Turn any document into clean, AI-ready Markdown — locally on your machine. Desktop app for Windows, macOS & Linux powered by MarkItDown, Docling, GLM-OCR and Markit. |
+| ![](https://img.shields.io/github/stars/Souheil007/Rag_Full_Version?style=flat-square&label=%E2%AD%90) | [**Rag_Full_Version**](https://github.com/Souheil007/Rag_Full_Version) | Production-grade Document RAG with IBM Docling AST parsing, automated VLM table repair (Pixtral), dual-representation serialization, hybrid RRF retrieval, and sub-   2s latency. |
+| ![](https://img.shields.io/github/stars/yashrajagawane/documind?style=flat-square&label=%E2%AD%90) | [**documind**](https://github.com/yashrajagawane/documind) | AI-powered document intelligence platform — upload, parse, and chat with your documents using RAG. Next.js + FastAPI + PostgreSQL + Qdrant, with Docling for layout-aware parsing and Gemini for generation. JWT auth, per-user data isolation, source-cited answers. |
 
 ### OCR Plugins
 
@@ -133,6 +141,7 @@ Official RAG examples with **Milvus**, **Weaviate**, **Qdrant**, and **OpenSearc
 | ![](https://img.shields.io/github/stars/felixdittrich92/docling-OCR-OnnxTR?style=flat-square&label=%E2%AD%90) | [**docling-OCR-OnnxTR**](https://github.com/felixdittrich92/docling-OCR-OnnxTR) | OnnxTR (ONNX Runtime) OCR plugin. CPU, CUDA, OpenVINO. Multilingual |
 | ![](https://img.shields.io/github/stars/DCC-BS/docling-glm-ocr?style=flat-square&label=%E2%AD%90) | [**docling-glm-ocr**](https://github.com/DCC-BS/docling-glm-ocr) | A docling plugin to integrate a remote hosted GLM-OCR OCR model into docling |
 | ![](https://img.shields.io/github/stars/heripo-lab/heripo-engine?style=flat-square&label=%E2%AD%90) | [**heripo-engine**](https://github.com/heripo-lab/heripo-engine) | TypeScript library for extracting structured data from archaeological excavation report PDFs using Docling SDK and LLM-powered analysis |
+| ![](https://img.shields.io/github/stars/andersfylling/docling-v2-500m-qonnx?style=flat-square&label=%E2%AD%90) | [**docling-v2-500m-qonnx**](https://github.com/andersfylling/docling-v2-500m-qonnx) | Quantized Granite Docling V2 500M for offline CPU OCR and document parsing with ONNX Runtime (INT8 vision, Q8 text). |
 
 ## Articles & Tutorials
 
